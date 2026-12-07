@@ -1,18 +1,24 @@
 # プロジェクト開発コンテキスト（AI指示用前提ルール）
 
-このリポジトリに新しいHTMLページや機能を追加する際は、以下の共通ルール・環境設定を必ず引き継いで実装してください。
+当リポジトリ（`life-notes`）で新しいLPやメモページを追加・修正する際は、以下の共通ルールに沿って実装してください。
 
-## 1. リポジトリ・公開環境
-* **公開URL:** https://（あなたのユーザー名）.github.io/（リポジトリ名）/
-* **ホスティング:** GitHub Pages（ルート階層にHTMLを配置）
-* **デザインテイスト:** 清潔感・信頼感のあるネイビー基調（`#0f4c81`）＋アクセントカラー（`#e65100`）、カード型レイアウト、PC・スマホ両対応のレスポンシブデザイン。
+## 1. リポジトリ・公開環境・構成
+- **リポジトリ / 公開URL:** `life-notes`（https://github.io）/ GitHub Pages
+- **ディレクトリ構成:**
+  - ルート (`/`): `index.html`（メインメニュー・LPリンク集）、`README.md`、`CONTEXT.md`
+  - 共通リソース: `/assets/css/style.css`、`/assets/js/`（`favicon.js` 等）
+  - コンテンツ格納: サブフォルダ方式（例: `flight/index.html`、`sneakers/index.html`）
+- **デザイン:** ネイビー基調（ `#0f4c81` ）＋アクセント（ `#e65100` ）のカード型・レスポンシブデザイン
 
 ## 2. 共通ファイル・技術ルール
-* **CSS共通化:** スタイルはすべて既存の `style.css` を読み込む（`<link rel="stylesheet" href="style.css">`）。新しいページ専用のスタイルが必要な場合のみ、`style.css` の末尾に追記する形で管理し、HTML内に直接 `<style>` は書かない。
-* **ファビコン共通化:** `<head>` 内に `<script src="favicon.js"></script>` を必ず記述し、既存の動的生成ファビコンを全ページで共有する。
-* **アクセス解析（GA4）:** `<head>` の直下に、既存ページ（`index.html`）と同じ Google アナリティクス（GA4）の計測タグ（`G-XXXXXXXXXX`）を必ず埋め込む。
+サブフォルダ（例: `/recipe/index.html`）に配置するため、共通ファイルは **1つ上の階層（`../assets/`）から相対パス** で読み込みます。
+- **CSS:** `<link rel="stylesheet" href="../assets/css/style.css">` を記述。専用スタイルは `style.css` 末尾に追記。
+- **JS・解析:** `<script src="../assets/js/favicon.js"></script>` と既存のGA4タグを`<head>`内に配置。
 
-## 3. コーディング規約
-* インデントは **半角スペース2桁** で統一する。
-* 外部サイトへのリンク（`<a>`）には必ず `target="_blank" rel="noopener noreferrer"` を付与する。
-* 出力するコードが長くなる場合は、途中で途切れないようファイル単位（HTMLとCSSなど）に分割して出力する。
+## 3. ページ追加時の更新ルール
+新規テーマLP追加時は、以下2箇所も必ず更新します：
+1. ルートの `index.html`（メニューの `<ul>` 内にリンク追加）
+2. `README.md`（コンテンツ一覧表への追記）
+
+## 4. コーディング規約
+- インデントは半角スペース2桁。外部サイトリンクには `target="_blank" rel="noopener noreferrer"` を付与。
