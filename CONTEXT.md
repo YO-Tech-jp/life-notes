@@ -3,7 +3,7 @@
 当リポジトリ（`life-notes`）で新しいLPやメモページを追加・修正する際は、以下の共通ルールに沿って実装してください。
 
 ## 1. リポジトリ・公開環境・構成
-- **リポジトリ / 公開URL:** `life-notes`（https://github.io）/ GitHub Pages
+- **リポジトリ / 公開URL:** `life-notes`　https://github.com/YO-Tech-jp/life-notes
 - **ディレクトリ構成:**
   - ルート (`/`): `index.html`（メインメニュー・LPリンク集）、`README.md`、`CONTEXT.md`
   - 共通リソース: `/assets/css/style.css`、`/assets/js/`（`favicon.js` 等）
