@@ -13,8 +13,12 @@
 ## 2. 共通ファイル・技術ルール
 サブフォルダ（例: `/recipe/index.html`）に配置するため、共通ファイルは **1つ上の階層（`../assets/`）から相対パス** で読み込みます。
 - **CSS:** `<link rel="stylesheet" href="../assets/css/style.css">` を記述。専用スタイルは `style.css` 末尾に追記。
-- **JS・解析:** `<script src="../assets/js/favicon.js"></script>` と既存のGA4タグを`<head>`内に配置。
-
+- **JS・解析:** `<script src="../assets/js/favicon.js"></script>` と以下のGA4タグを `<head>` 内に配置。
+  ```html
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://googletagmanager.com"></script>
+  ...
+  ```
 ## 3. ページ追加時の更新ルール
 新規テーマLP追加時は、以下2箇所も必ず更新します：
 1. ルートの `index.html`（メニューの `<ul>` 内にリンク追加）
