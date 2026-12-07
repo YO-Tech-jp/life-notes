@@ -16,13 +16,11 @@
 - **JS・解析:** `<script src="../assets/js/favicon.js"></script>` と以下のGA4タグを `<head>` 内に配置。
   ```html
   <!-- Google tag (gtag.js) -->
-  <script async src="https://googletagmanager.com"></script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NXWQV3F4"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-  
-    gtag('config', 'G-YER60QW2Y8');
   </script>
   
 ## 3. ページ追加時の更新ルール
