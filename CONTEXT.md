@@ -17,8 +17,14 @@
   ```html
   <!-- Google tag (gtag.js) -->
   <script async src="https://googletagmanager.com"></script>
-  ...
-  ```
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  
+    gtag('config', 'G-YER60QW2Y8');
+  </script>
+  
 ## 3. ページ追加時の更新ルール
 新規テーマLP追加時は、以下2箇所も必ず更新します：
 1. ルートの `index.html`（メニューの `<ul>` 内にリンク追加）
