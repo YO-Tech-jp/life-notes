@@ -1,18 +1,12 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NXWQV3F4"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ニューバランス ブラック 4E 比較＆新宿店舗メモ</title>
   <link rel="stylesheet" href="../assets/css/style.css">
   <script src="../assets/js/map.js" defer></script>
+  <script src="../assets/js/toggle.js"></script>
 </head>
 <body>
   <header>
@@ -24,6 +18,21 @@
   <div class="container">
     <section>
       <h2>モデル別スペック・価格比較</h2>
+
+      <!-- 価格表示スイッチの配置 -->
+      <div class="price-toggle-bar">
+        <span>画像を表示</span>
+        <label class="toggle-switch">
+          <input type="checkbox" data-toggle-target="sneaker-image" checked>
+          <span class="toggle-slider"></span>
+        </label>
+        <span>価格を表示</span>
+        <label class="toggle-switch">
+          <input type="checkbox" data-toggle-target="amazon-price" checked>
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+
 
       <!-- PC用テーブル -->
       <div class="table-wrapper comp-pc-wrap">
@@ -50,14 +59,14 @@
             </tr>
           </thead>
           <tbody>
-            <tr>
+            <tr data-toggle-group="sneaker-image">
               <th>画像</th>
               <td class="comp-item-img-wrap"><img src="mw880v6.jpg" alt="MW880 v6" class="comp-item-img"></td>
               <td class="comp-item-img-wrap"><img src="mw880g.jpg" alt="MW880G GORE-TEX" class="comp-item-img"></td>
               <td class="comp-item-img-wrap"><img src="nitrel-v6.jpg" alt="DynaSoft Nitrel v6" class="comp-item-img"></td>
               <td class="comp-item-img-wrap"><img src="880v7.jpg" alt="Walking Fresh Foam 880 v7" class="comp-item-img"></td>
             </tr>
-            <tr>
+            <tr data-toggle-group="amazon-price">
               <th>Amazon価格</th>
               <td><span class="comp-price">9,248円</span></td>
               <td><span class="comp-price">12,320円</span></td>
