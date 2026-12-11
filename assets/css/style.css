@@ -491,7 +491,9 @@ footer {
   transform: translateX(22px);
 }
 
-/* === スイッチOFF時にAmazon価格を非表示にする === */
-body.hide-amazon-price .amazon-price {
+/* === スイッチOFF時に非表示にする === */
+/* どのスイッチからでも使える共通の非表示クラス */
+.is-toggle-hidden {
   display: none !important;
 }
+
