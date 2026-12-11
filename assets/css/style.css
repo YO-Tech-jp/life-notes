@@ -434,3 +434,64 @@ footer {
   header h1 { font-size: 1.45rem; }
   h2 { font-size: 1.25rem; }
 }
+
+
+/* === Amazon価格表示トグルスイッチ === */
+.price-toggle-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* 右寄せ（左寄せにしたい場合は flex-start に変更） */
+  gap: 10px;
+  margin: 12px 0 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 26px;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: #ccc;
+  border-radius: 26px;
+  transition: 0.25s;
+}
+
+.toggle-slider::before {
+  content: "";
+  position: absolute;
+  height: 20px;
+  width: 20px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.25s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* ONのときの色（Amazon風のオレンジ） */
+.toggle-switch input:checked + .toggle-slider {
+  background-color: #ff9900;
+}
+
+.toggle-switch input:checked + .toggle-slider::before {
+  transform: translateX(22px);
+}
+
+/* === スイッチOFF時にAmazon価格を非表示にする === */
+body.hide-amazon-price .amazon-price {
+  display: none !important;
+}
