@@ -13,6 +13,7 @@
   <title>パナソニック ラムダッシュ 5枚刃 比較＆新宿店舗メモ</title>
   <link rel="stylesheet" href="../assets/css/style.css">
   <script src="../assets/js/favicon.js" defer></script>
+  <script src="../assets/js/price-toggle.js"></script>
 </head>
 <body>
   <header>
@@ -24,6 +25,15 @@
   <div class="container">
     <section>
       <h2>モデル別スペック・価格比較</h2>
+
+      <!-- 価格表示スイッチの配置 -->
+      <div class="price-toggle-bar">
+        <span>価格を表示</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="priceToggle" checked>
+        <span class="toggle-slider"></span>
+        </label>
+      </div>
 
       <!-- PC用テーブル -->
       <div class="table-wrapper comp-pc-wrap">
@@ -52,7 +62,7 @@
               <td class="comp-item-img-wrap"><img src="es-lvfx-k.jpg" alt="ES-LVFX-K" class="comp-item-img"></td>
               <td class="comp-item-img-wrap"><img src="es-nlv68-k.jpg" alt="ES-NLV68-K" class="comp-item-img"></td>
             </tr>
-            <tr>
+            <tr class="amazon-price">
               <th>Amazon価格</th>
               <td><span class="comp-price">18,990円</span></td>
               <td><span class="comp-price">18,480円</span></td>
