@@ -23,3 +23,19 @@
 ## 🛠 特徴・使用技術
 - **特徴**: 意思決定を促す情報設計、拡張性の高いファイル構成、生成AIとの協働による高速開発、GA4によるアクセス解析
 - **使用技術**: HTML5, CSS3, JavaScript, Google Analytics 4, GitHub Pages
+
+## 💻 ローカル環境での動作確認手順
+`recipes.json` や `.md` ファイルを `fetch()` で読み込むため、HTMLファイルを直接ブラウザで開くとCORSエラーになります。確認時は以下の手順でローカルサーバーを起動してください。
+1. **Git Bash** を起動する
+2. プロジェクトのフォルダへ移動する
+   ```bash
+   cd /c/MyWork/life-notes
+   ```
+3. 簡易ローカルサーバーを起動する
+   ```bash
+   npx serve -l 8000
+   ```
+4. ブラウザで以下のURLにアクセスする
+   * トップページ：`http://localhost:8000/`
+   * レシピ一覧：`http://localhost:8000/recipe/`
+5. 確認が終わったら、Git Bash 上で `Ctrl + C` を押してサーバーを停止する
