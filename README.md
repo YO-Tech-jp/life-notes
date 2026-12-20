@@ -12,6 +12,7 @@
 | **航空券 賢い買い方＆完全比較ガイド** | 手数料やキャンセル規定などを比較し、最適な予約先を選ぶガイド | [ページを見る](https://yo-tech-jp.github.io/life-notes/flight/) |
 | **スニーカー購入ガイド** | 用途や履き心地・選び方のポイントを整理した検討ガイド | [ページを見る](https://yo-tech-jp.github.io/life-notes/sneakers/) |
 | **電気シェーバー購入ガイド** | 駆動方式や肌質などの比較軸をまとめた検討ガイド | [ページを見る](https://yo-tech-jp.github.io/life-notes/shaver/) |
+| **お気に入りレシピ集** | 料理の黄金比や手順のMDメモを一覧・検索・ポップアップ閲覧できるレシピ集 | [ページを見る](https://yo-tech-jp.github.io/life-notes/recipe/) |
 
 ## 🗂 ディレクトリ構成
 共通アセットを `assets/` に集約し、各LPをサブフォルダで管理しています。
