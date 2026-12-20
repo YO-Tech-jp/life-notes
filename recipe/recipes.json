@@ -1,0 +1,65 @@
+[
+  {
+    "id": "kabu",
+    "title": "赤かぶと白かぶのゆず甘酢漬け（大量仕込み・黄金比版）",
+    "description": "酢3：砂糖2の黄金比だれで作る、見た目も華やかな紅白かぶの甘酢漬け。翌日から食べられ、2〜3日後が食べ頃です。",
+    "image": "kabu.jpg",
+    "mdFile": "kabu.md",
+    "time": "約20分（漬け込み除く）",
+    "calories": "約45kcal / 1食分"
+  },
+  {
+    "id": "kabunameko",
+    "title": "株なめこの香ばしマーガリン醤油炒め（黒胡椒＆レモン仕上げ）",
+    "description": "水洗いせず香ばしく焼き目をつけた株なめこに、マーガリン醤油を絡めて黒胡椒とレモンでさっぱり仕上げる一品です。",
+    "image": "kabunameko.jpg",
+    "mdFile": "kabunameko.md",
+    "time": "約10分",
+    "calories": "約95kcal / 1人分"
+  },
+  {
+    "id": "komatsuna",
+    "title": "無限小松菜",
+    "description": "熱いうちに醤油洗いをした小松菜に、さきいか・塩昆布・かつお節の旨味とごま油を合わせたやみつき副菜です。",
+    "image": "komatsuna.jpg",
+    "mdFile": "komatsuna.md",
+    "time": "約10分",
+    "calories": "約85kcal / 1人分"
+  },
+  {
+    "id": "sawara-mushini",
+    "title": "キャベツと魚介の洋風蒸し煮",
+    "description": "たっぷりのキャベツときのこの上にさわらとえびつみれをのせて蒸し煮にし、仕上げにマーガリンとレモンでコクと爽やかさをプラス。",
+    "image": "kyabetu-sawara.jpg",
+    "mdFile": "kyabetu-sawara.md",
+    "time": "約20分",
+    "calories": "約290kcal / 1人分"
+  },
+  {
+    "id": "atsuage-kinoko",
+    "title": "厚揚げのたっぷり3種きのこあんかけ",
+    "description": "油なしでカリッと焼いた厚揚げに、エリンギ・えのき・しいたけの旨味たっぷりの和風あんを絡めたボリューム満点のおかず。",
+    "image": "atsuage-kinoko.jpg",
+    "mdFile": "atsuage-kinoko.md",
+    "time": "約15分",
+    "calories": "約240kcal / 1人分"
+  },
+  {
+    "id": "buta-nasu",
+    "title": "豚ももと長ナスの揚げ浸し風・特製ネギポン酢",
+    "description": "トロッと焼いた長ナスとカリッと焼いた豚もも肉を、煮切り酒ベースの特製ネギポン酢ダレに熱々のまま浸して味を染み込ませます。",
+    "image": "buta-nasu.jpg",
+    "mdFile": "buta-nasu.md",
+    "time": "約20分",
+    "calories": "約340kcal / 1人分"
+  },
+  {
+    "id": "ika-shirasu",
+    "title": "いかとしらすときゅうりのマリネ",
+    "description": "乳化させたオリーブオイルとレモン汁のドレッシングで、いか刺し・釜揚げしらす・千切りきゅうりを食べる直前に和える爽やかマリネ。",
+    "image": "ika-shirasu.jpg",
+    "mdFile": "ika-shirasu.md",
+    "time": "約10分",
+    "calories": "約125kcal / 1人分"
+  }
+]

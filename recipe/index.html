@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NXWQV3F4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>レシピメモ一覧</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/favicon.js"></script>
+  <!-- <script src="https://cdn.jsdelivr.net/gh/jquery/jquery@3.6.4/dist/jquery.min.js"></script> -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <span class="badge">LIFE NOTES RECIPE</span>
+      <h1>お気に入りレシピ集</h1>
+      <p>普段作る料理の黄金比や手順のメモまとめ</p>
+    </div>
+  </header>
+  <div class="container">
+    <input type="search" id="rcp-search" class="rcp-search" placeholder="料理名・材料・説明で検索...">
+    <div id="rcp-grid" class="rcp-grid"></div>
+  </div>
+
+  <div id="rcp-modal" class="rcp-modal">
+    <div class="rcp-modal-box">
+      <button type="button" id="rcp-close" class="rcp-close" aria-label="閉じる">×</button>
+      <div id="rcp-md" class="rcp-md"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p><a href="../index.html">← 暮らしのメモ トップへ戻る</a></p>
+  </footer>
+
+  <script src="../assets/js/recipe.js"></script>
+</body>
+</html>
