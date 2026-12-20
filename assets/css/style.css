@@ -640,3 +640,36 @@ footer {
   display: block;
 }
 
+/* === スマホ向けレシピ画面の最適化 === */
+@media (max-width: 600px) {
+  .rcp-grid {
+    gap: 14px;
+  }
+
+  .rcp-thumb {
+    aspect-ratio: auto;
+    height: 150px;
+  }
+
+  .rcp-body {
+    padding: 12px 14px;
+  }
+
+  .rcp-title {
+    font-size: 1rem;
+  }
+
+  .rcp-modal {
+    padding: 10px;
+  }
+
+  .rcp-modal-box {
+    padding: 22px 16px;
+    margin: 10px auto;
+  }
+
+  .rcp-modal-img {
+    max-height: 220px;
+  }
+}
+
