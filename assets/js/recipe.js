@@ -21,6 +21,28 @@ document.addEventListener('DOMContentLoaded', () => {
       console.error(err);
       grid.innerHTML = '<p>レシピデータの読み込みに失敗しました。</p>';
     });
+
+  function openModal(mdFile, imgFile) {
+    const modalImgHtml = imgFile
+      ? `<img src="${basePath}/images/${imgFile}" alt="完成写真" class="rcp-modal-img" onerror="this.style.display='none'">`
+      : '';
+
+    fetch(`${basePath}/items/${mdFile}`)
+      .then(res => {
+        if (!res.ok) throw new Error('MD読み込み失敗');
+        return res.text();
+      })
+      .then(mdText => {
+        modalBody.innerHTML = modalImgHtml + marked.parse(mdText);
+        modal.classList.add('is-open');
+      })
+      .catch(err => {
+        console.error(err);
+        modalBody.innerHTML = '<p>レシピ詳細の読み込みに失敗しました。</p>';
+        modal.classList.add('is-open');
+      });
+  }
+
   function renderCards(list) {
     if (!list.length) {
       grid.innerHTML = '<p>該当するレシピが見つかりませんでした。</p>';
@@ -29,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     grid.innerHTML = list.map(item => {
       const thumbHtml = item.image
-        ? `<img src="${basePath}/images/${item.image}" alt="${item.title}" class="rcp-thumb">`
+        ? `<img src="${basePath}/images/${item.image}" alt="${item.title}" class="rcp-thumb" onerror="this.outerHTML='<div class=\\'rcp-thumb\\' aria-label=\\'No Image\\'>🍳</div>'">`
         : `<div class="rcp-thumb" aria-label="No Image">🍳</div>`;
 
       const metaParts = [];
@@ -50,6 +72,12 @@ document.addEventListener('DOMContentLoaded', () => {
         </article>
       `;
     }).join('');
+
+    grid.querySelectorAll('.rcp-card').forEach(card => {
+      card.addEventListener('click', () => {
+        openModal(card.dataset.md, card.dataset.image);
+      });
+    });
   }
 
   searchInput.addEventListener('input', e => {
@@ -59,32 +87,6 @@ document.addEventListener('DOMContentLoaded', () => {
       (r.description && r.description.toLowerCase().includes(kw))
     );
     renderCards(filtered);
-  });
-
-  grid.addEventListener('click', e => {
-    const card = e.target.closest('.rcp-card');
-    if (!card) return;
-    const mdFile = card.dataset.md;
-    const imgFile = card.dataset.image;
-
-    const modalImgHtml = imgFile
-      ? `<img src="${basePath}/images/${imgFile}" alt="完成写真" class="rcp-modal-img" onerror="this.style.display='none'">`
-      : '';
-
-    fetch(`${basePath}/items/${mdFile}`)
-      .then(res => {
-        if (!res.ok) throw new Error('MD読み込み失敗');
-        return res.text();
-      })
-      .then(mdText => {
-        modalBody.innerHTML = modalImgHtml + marked.parse(mdText);
-        modal.classList.add('is-open');
-      })
-      .catch(err => {
-        console.error(err);
-        modalBody.innerHTML = '<p>レシピ詳細の読み込みに失敗しました。</p>';
-        modal.classList.add('is-open');
-      });
   });
 
   const closeModal = () => modal.classList.remove('is-open');
@@ -97,5 +99,6 @@ document.addEventListener('DOMContentLoaded', () => {
       closeModal();
     }
   });
+
 });
 
